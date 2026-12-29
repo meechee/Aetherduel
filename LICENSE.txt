@@ -1,0 +1,22 @@
+AETHERDUEL END USER LICENSE
+
+By installing or playing this game you accept these terms.
+
+1. You may download, install and play Aetherduel free of charge for personal, non-commercial use, and share the
+   unchanged download with others.
+2. You may not sell it, take it apart, extract or reuse its code, characters, art, sound or other content, or put any
+   part of it into another product or service, except where the law says you may regardless of this license.
+3. The game contains technology and content licensed from Epic Games, Inc. You may use it only as an inseparable part
+   of this game.
+4. NO WARRANTY. THE GAME, INCLUDING ALL TECHNOLOGY AND CONTENT LICENSED FROM EPIC GAMES, INC. AND OTHERS, IS PROVIDED
+   "AS IS" AND "AS AVAILABLE", WITHOUT REPRESENTATIONS, WARRANTIES OR CONDITIONS OF ANY KIND, EXPRESS OR IMPLIED,
+   INCLUDING MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, TITLE AND NON-INFRINGEMENT. YOU USE IT AT YOUR OWN RISK.
+5. NO LIABILITY. TO THE FULLEST EXTENT THE LAW ALLOWS, NEITHER THE MAKERS OF THIS GAME NOR EPIC GAMES, INC., NOR THEIR
+   AFFILIATES, LICENSORS OR SERVICE PROVIDERS, ARE LIABLE FOR ANY CLAIM, DAMAGE OR LOSS ARISING FROM THE GAME OR ITS USE.
+6. Online duels use Epic Online Services. To connect two players, the game creates an anonymous player id for your
+   computer, and the two computers may learn each other's internet address. Epic's privacy policy applies to that
+   service: https://www.epicgames.com/privacypolicy
+7. This license ends if you break these terms. Then delete the game.
+
+Aetherduel uses Unreal(R) Engine. Unreal(R) is a trademark or registered trademark of Epic Games, Inc. in the United
+States of America and elsewhere. Unreal(R) Engine, Copyright 1998 - 2026, Epic Games, Inc. All rights reserved.
