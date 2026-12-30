@@ -23,8 +23,12 @@ After that it opens normally.
 
 ## Duel a friend
 
-Online duels are built and are being switched on. This version shows the page in the menu, but it cannot connect two
-homes yet. The next version will: one player opens a duel and gets a code, and the other types it in.
+1. Both of you download the newest version.
+2. Both choose **Duel a friend** in the menu.
+3. One chooses **Open a duel** and tells the other the six-letter code.
+4. The other chooses **Type a code** and enters it. The duel begins by itself.
+
+No account is needed. You each use your own wizard and spells, and the duel is held in the place chosen by the one who opened it.
 
 ## Controls
 
