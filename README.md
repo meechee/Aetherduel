@@ -13,14 +13,10 @@ You need a Mac with Apple silicon (M1 or newer), macOS 14 or newer, and about 4 
 
 ## First start
 
-macOS stops this app the first time and says that Apple could not check it for malware. Apple has not looked at this version yet, and
-macOS says this about every such app. If you trust where you got it, you can allow it:
-
 1. Open the zip, then drag **Aetherduel** to your Applications folder.
-2. Double-click it. When the warning appears, choose **Done**, not Move to Trash.
-3. Open **System Settings**, then **Privacy & Security**, scroll down, and choose **Open Anyway** next to Aetherduel.
+2. Double-click it. macOS says that it came from the internet and that Apple found nothing harmful in it. Choose **Open**.
 
-After that it opens normally.
+If macOS says instead that Apple could not check it for malware, you have an earlier download. Delete it and download the game again.
 
 ## New in 1.1
 
