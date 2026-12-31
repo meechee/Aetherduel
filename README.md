@@ -11,10 +11,7 @@ and overpower your rival when two great spells lock together.
 | | File | You need |
 |---|---|---|
 | Mac, version 1.2 | **[Aetherduel-Mac.zip](https://github.com/meechee/Aetherduel/releases/latest/download/Aetherduel-Mac.zip)** | Apple silicon (M1 or newer), macOS 14 or newer, about 4 GB of free space |
-| Windows, version 1.1 for now | **[Aetherduel-Windows.zip](https://github.com/meechee/Aetherduel/releases/download/v1.1/Aetherduel-Windows.zip)** | Windows 11 or 10 (64-bit), a graphics card that supports DirectX 12, about 4 GB of free space. Tested on Windows 11. |
-
-Version 1.2 for Windows is on its way. Until it is here, a Mac and a Windows PC can only duel each other in version 1.1,
-because 1.1 and 1.2 cannot duel each other: [version 1.1 for the Mac](https://github.com/meechee/Aetherduel/releases/download/v1.1/Aetherduel-Mac.zip) is still there for that.
+| Windows, version 1.2 | **[Aetherduel-Windows.zip](https://github.com/meechee/Aetherduel/releases/latest/download/Aetherduel-Windows.zip)** | Windows 11 or 10 (64-bit), a graphics card that supports DirectX 12, about 4 GB of free space. Tested on Windows 11. |
 
 ## First start on a Mac
 
