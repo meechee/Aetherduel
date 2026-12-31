@@ -7,16 +7,26 @@ Then duel in a torchlit stadium or on an open highland: ward, parry, blink, and 
 
 ## Download
 
-**[Get the newest version](https://github.com/meechee/Aetherduel/releases/latest)** and choose `Aetherduel-Mac.zip`.
+**[Get the newest version](https://github.com/meechee/Aetherduel/releases/latest)** and choose the file for your computer.
 
-You need a Mac with Apple silicon (M1 or newer), macOS 14 or newer, and about 4 GB of free space.
+| | File | You need |
+|---|---|---|
+| Mac | `Aetherduel-Mac.zip` | Apple silicon (M1 or newer), macOS 14 or newer, about 4 GB of free space |
+| Windows | `Aetherduel-Windows.zip` | Windows 11 or 10 (64-bit), a graphics card that supports DirectX 12, about 4 GB of free space. Tested on Windows 11. |
 
-## First start
+## First start on a Mac
 
 1. Open the zip, then drag **Aetherduel** to your Applications folder.
 2. Double-click it. macOS says that it came from the internet and that Apple found nothing harmful in it. Choose **Open**.
 
 If macOS says instead that Apple could not check it for malware, you have an earlier download. Delete it and download the game again.
+
+## First start on Windows
+
+1. Unzip the download first: right-click `Aetherduel-Windows.zip` and choose **Extract All**. The game does not run from inside the zip.
+2. Open the unzipped **Aetherduel** folder and run **Aetherduel.exe**.
+3. Windows may say "Windows protected your PC", because the game is not signed. Choose **More info**, then **Run anyway**.
+4. At your first online duel, Windows Firewall asks about the game. Choose **Allow**, and tick **Public networks** too if your PC is on one. If it is refused, your friend is found but no round starts.
 
 ## New in 1.1
 
@@ -27,7 +37,7 @@ If macOS says instead that Apple could not check it for malware, you have an ear
 
 ## Duel a friend
 
-1. Both of you download the newest version. Version 1.0 cannot duel 1.1.
+1. Both of you download the newest version. Version 1.0 cannot duel 1.1. A Mac and a Windows PC can duel each other.
 2. Both choose **Duel a friend** in the menu.
 3. One chooses **Open a duel** and tells the other the six-letter code.
 4. The other chooses **Type a code** and enters it. The duel begins by itself.
